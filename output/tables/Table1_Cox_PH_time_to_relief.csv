@@ -1,0 +1,6 @@
+"Model","Variable","HR","CI_low","CI_high","p_value"
+"Univariable Cox PH","groupGON/LONB",1.56,1.02,2.39,"0.042"
+"Multivariable Adjusted Cox PH","groupGON/LONB",1.5,0.98,2.32,"0.065"
+"Multivariable Adjusted Cox PH","age",1,0.97,1.04,"0.827"
+"Multivariable Adjusted Cox PH","Upright_NRS_0h",0.94,0.76,1.15,"0.526"
+"Multivariable Adjusted Cox PH","TCD_MFV_0h",0.99,0.96,1.02,"0.418"
