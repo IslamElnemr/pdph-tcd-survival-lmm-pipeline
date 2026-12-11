@@ -1,0 +1,26 @@
+{
+  "title": "Survival and Mixed-Effects Pipeline for a Headache and Transcranial Doppler RCT (R)",
+  "description": "R pipeline for a randomised trial with time-to-event and repeated-measures outcomes: Kaplan-Meier, log-rank and Cox regression with Schoenfeld tests, plus baseline-adjusted linear mixed-effects models with Holm-adjusted contrasts. Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Elnemr, Islam Elsayed",
+      "orcid": "0000-0002-4415-7304"
+    }
+  ],
+  "keywords": [
+    "biostatistics",
+    "R",
+    "reproducible research",
+    "synthetic data",
+    "randomized controlled trial",
+    "survival analysis",
+    "Cox regression",
+    "linear mixed-effects model",
+    "transcranial Doppler",
+    "post-dural puncture headache",
+    "regional anaesthesia"
+  ]
+}
