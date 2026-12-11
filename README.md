@@ -1,5 +1,7 @@
 # Neurology Survival & Transcranial Doppler (TCD) Mixed-Effects Pipeline for PDPH (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24876243.svg)](https://doi.org/10.5281/zenodo.24876243)
+
 A reproducible R biostatistical pipeline for **headache and neurosonology randomized controlled trials (RCTs)** — demonstrated on a **Post-Dural Puncture Headache (PDPH)** trial comparing **Sphenopalatine Ganglion Block (SPGB)** vs. **Greater/Lesser Occipital Nerve Block (GON/LONB)**.
 
 > **Data Privacy Notice:**
